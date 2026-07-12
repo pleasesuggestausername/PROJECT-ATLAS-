@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SalesPilot AI — Your sales command center</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand"><span class="brand-mark">✦</span><span>SalesPilot<span class="brand-ai">AI</span></span></div>
+        <div class="workspace"><span class="avatar">AB</span><span>Atlas Bearings</span><button aria-label="Switch workspace">⌄</button></div>
+        <nav>
+          <p class="nav-label">WORKSPACE</p>
+          <button class="nav-item active" data-view="dashboard"><span>▦</span>Overview</button>
+          <button class="nav-item" data-view="customers"><span>♙</span>Customers <b>12</b></button>
+          <button class="nav-item" data-view="deals"><span>◇</span>Deals</button>
+          <button class="nav-item" data-view="quotations"><span>▤</span>Quotations</button>
+          <p class="nav-label">AI WORKSPACE</p>
+          <button class="nav-item" data-view="assistant"><span>✦</span>Ask SalesPilot</button>
+          <button class="nav-item" data-view="followups"><span>↗</span>Follow-ups <b class="red">8</b></button>
+          <button class="nav-item" data-view="meetings"><span>◫</span>Meeting notes</button>
+          <p class="nav-label">MANAGE</p>
+          <button class="nav-item"><span>◔</span>Activity</button>
+          <button class="nav-item"><span>⚙</span>Settings</button>
+        </nav>
+        <div class="sidebar-footer"><div class="help"><span>?</span><div><strong>Need a hand?</strong><small>Visit help centre</small></div></div><div class="profile"><span class="avatar warm">RS</span><div><strong>Rohit Sharma</strong><small>Sales Manager</small></div><button>•••</button></div></div>
+      </aside>
+      <main>
+        <header class="topbar"><div><p class="eyebrow" id="eyebrow">FRIDAY, 11 JULY</p><h1 id="page-title">Good morning, Rohit <span>✦</span></h1></div><div class="top-actions"><button class="icon-btn" id="search-btn" aria-label="Search">⌕</button><button class="icon-btn notice" aria-label="Notifications">♧<i></i></button><button class="primary" id="new-quote">+ New quotation</button></div></header>
+        <section id="dashboard" class="view active-view">
+          <div class="brief-banner"><div class="brief-icon">✦</div><div><span class="pill">YOUR AI SALES BRIEF</span><h2>2 deals need your attention today.</h2><p>₹18.4L is at risk across 3 opportunities. I’ve prepared the next best actions.</p></div><button class="dark-button" data-view-target="assistant">Review brief <span>→</span></button></div>
+          <div class="metrics"><article><div class="metric-top"><span>PIPELINE VALUE</span><span class="trend">↗ 12.5%</span></div><strong>₹1.84 Cr</strong><p>vs. ₹1.63 Cr last month</p><div class="spark orange"></div></article><article><div class="metric-top"><span>OPEN DEALS</span><span class="trend">↗ 8.2%</span></div><strong>42</strong><p>6 expected to close this month</p><div class="spark blue"></div></article><article><div class="metric-top"><span>WIN RATE</span><span class="trend">↗ 4.1%</span></div><strong>34.6%</strong><p>vs. 30.5% last quarter</p><div class="spark green"></div></article><article><div class="metric-top"><span>FOLLOW-UPS DUE</span><span class="risk">8 needs attention</span></div><strong>14</strong><p>5 due today</p><div class="spark red"></div></article></div>
+          <div class="dashboard-grid"><section class="panel pipeline"><div class="panel-heading"><div><h3>Sales pipeline</h3><p>42 active opportunities · ₹1.84 Cr total value</p></div><button class="text-btn" data-view-target="deals">View pipeline →</button></div><div class="funnel"><div class="funnel-row"><span>Inquiry</span><div class="funnel-bar w100"><b>14 deals</b><em>₹62.4L</em></div></div><div class="funnel-row"><span>Qualified</span><div class="funnel-bar w81"><b>11 deals</b><em>₹48.8L</em></div></div><div class="funnel-row"><span>Quotation</span><div class="funnel-bar w65"><b>9 deals</b><em>₹36.7L</em></div></div><div class="funnel-row"><span>Negotiation</span><div class="funnel-bar w45"><b>5 deals</b><em>₹24.2L</em></div></div><div class="funnel-row"><span>Closing</span><div class="funnel-bar w27"><b>3 deals</b><em>₹11.9L</em></div></div></div></section>
+          <section class="panel priorities"><div class="panel-heading"><div><h3>Priority actions</h3><p>AI-ranked based on urgency and deal value</p></div><button class="text-btn" data-view-target="followups">View all →</button></div><div id="priority-list"></div></section></div>
+          <div class="dashboard-grid bottom-grid"><section class="panel activity"><div class="panel-heading"><div><h3>Recent activity</h3><p>What’s moving across your accounts</p></div><button class="text-btn">View all →</button></div><div id="activity-list"></div></section><section class="panel insight"><div class="insight-gradient"><span class="pill light">✦ AI INSIGHT</span><h3>You're 18% more likely to close this month.</h3><p>Response time is up and 6 high-value deals have strong buying signals.</p><button data-view-target="assistant">Explore insight →</button></div></section></div>
+        </section>
+        <section id="customers" class="view"><div class="section-head"><div><h2>Customers</h2><p>Keep every customer relationship moving forward.</p></div><button class="primary">+ Add customer</button></div><div class="toolbar"><input placeholder="Search customers..." /><button>Filter ▾</button><button>Sort: Recent ▾</button></div><div class="panel table-wrap"><table><thead><tr><th>COMPANY</th><th>CONTACT</th><th>OPEN VALUE</th><th>LAST ACTIVITY</th><th>HEALTH</th></tr></thead><tbody id="customers-table"></tbody></table></div></section>
+        <section id="deals" class="view"><div class="section-head"><div><h2>Deals</h2><p>Track every opportunity from inquiry to close.</p></div><button class="primary" id="add-deal">+ New deal</button></div><div class="deal-board" id="deal-board"></div></section>
+        <section id="quotations" class="view"><div class="section-head"><div><h2>Quotations</h2><p>Generate accurate, on-brand quotes in minutes.</p></div><button class="primary" id="quote-generator">✦ Generate with AI</button></div><div class="quote-layout"><section class="panel quote-form"><div class="panel-heading"><div><h3>Create quotation</h3><p>Fill the basics and let SalesPilot prepare a draft.</p></div></div><label>Customer<select id="quote-customer"><option>Nordex Engineering Pvt. Ltd.</option><option>Prism Auto Components</option><option>Vega Industrial Systems</option></select></label><label>Product / requirement<input id="quote-product" value="Spherical roller bearings — 22216 series" /></label><div class="two-inputs"><label>Quantity<input id="quote-quantity" value="200" type="number" /></label><label>Target value<input id="quote-value" value="4,80,000" /></label></div><label>Notes<textarea id="quote-notes">Delivery required within 3 weeks. Include freight separately.</textarea></label><button class="primary full" id="generate-draft">Generate draft quotation ✦</button></section><section class="panel quote-preview"><div class="quote-top"><div class="brand small"><span class="brand-mark">✦</span>ATLAS BEARINGS</div><span class="draft-tag">DRAFT</span></div><div id="quote-content"><p class="muted">QUOTATION #QT-2026-184</p><h2>Quotation preview</h2><p>Select a customer and generate a draft to see the AI-built quotation here.</p></div></section></div></section>
+        <section id="assistant" class="view assistant-view"><div class="assistant-intro"><div class="orb">✦</div><span class="pill">SALES INTELLIGENCE</span><h2>How can I help you move sales forward?</h2><p>I can work across your deals, customers, quotations, and activity.</p></div><div class="suggestions"><button data-prompt="Show me today’s priority customers">Show today’s priority customers <span>→</span></button><button data-prompt="Which deals are at risk?">Which deals are at risk? <span>→</span></button><button data-prompt="Draft a follow-up for Nordex">Draft a follow-up for Nordex <span>→</span></button><button data-prompt="What should I focus on this week?">What should I focus on this week? <span>→</span></button></div><div class="chat-card"><div id="chat-messages"><div class="message ai"><span class="mini-orb">✦</span><div>Hello Rohit — I’ve reviewed your pipeline. Nordex Engineering and Prism Auto Components are the two conversations most worth moving today.</div></div></div><form id="chat-form"><input id="chat-input" placeholder="Ask anything about your sales…" autocomplete="off" /><button aria-label="Send">↑</button></form><p>SalesPilot may make mistakes. Verify important information before acting.</p></div></section>
+        <section id="followups" class="view"><div class="section-head"><div><h2>Follow-ups</h2><p>Never let a valuable conversation go cold.</p></div><button class="primary">+ Create reminder</button></div><div class="followup-tabs"><button class="selected">All <b>14</b></button><button>Due today <b>5</b></button><button>Overdue <b class="red">3</b></button><button>Upcoming <b>6</b></button></div><div class="panel followup-list" id="followup-list"></div></section>
+        <section id="meetings" class="view"><div class="section-head"><div><h2>Meeting notes</h2><p>Turn every conversation into clear next steps.</p></div><button class="primary">+ New meeting note</button></div><div class="panel empty-state"><div>◫</div><h3>Capture your next customer conversation</h3><p>Add meeting notes and SalesPilot will surface action items, risks, and follow-ups.</p><button class="primary">Create meeting note</button></div></section>
+      </main>
+    </div>
+    <div class="modal-backdrop" id="modal"><div class="modal"><button class="modal-close" id="modal-close">×</button><div id="modal-body"></div></div></div>
+    <div class="toast" id="toast"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
